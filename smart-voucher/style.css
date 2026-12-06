@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: #eef3f8;
+  font-family: Arial, sans-serif;
+  color: #1f2d3d;
+}
+
+.halaman {
+  max-width: 460px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  color: #0b5ed7;
+  font-size: 28px;
+}
+
+.subjudul {
+  margin: 4px 0 20px;
+  color: #5b6b7c;
+}
+
+.kotak {
+  margin-bottom: 16px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #d5dde6;
+  border-radius: 8px;
+  text-align: left;
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+
+pre {
+  margin: 0;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+button {
+  padding: 10px 24px;
+  background: #0b5ed7;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0948a6;
+}
+
+button:focus-visible {
+  outline: 3px solid #9ec5fe;
+  outline-offset: 2px;
+}
+
+.catatan {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #5b6b7c;
+}
