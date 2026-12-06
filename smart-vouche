@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMART VOUCHER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="halaman">
+    <h1>SMART VOUCHER</h1>
+    <p class="subjudul">Sistem Kasir Mini ISP Sekolah</p>
+
+    <section class="kotak">
+      <h2>Struk Transaksi</h2>
+      <pre id="struk"></pre>
+    </section>
+
+    <button onclick="location.reload()">Transaksi Baru</button>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
